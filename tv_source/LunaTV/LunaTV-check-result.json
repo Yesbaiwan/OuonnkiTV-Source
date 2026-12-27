@@ -1,6 +1,6 @@
 {
-  "startDate": "2026/12/26 10:00",
-  "endDate": "2026/12/26 10:01",
+  "startDate": "2026/12/27 09:08",
+  "endDate": "2026/12/27 09:10",
   "playSpeedTestEnabled": true,
   "keywords": {
     "normal": [
@@ -18,10 +18,10 @@
     "search": "fallback",
     "play": "fallback"
   },
-  "duration": "80.0s",
+  "duration": "72.7s",
   "stats": {
     "total": 69,
-    "available": 42
+    "available": 43
   },
   "results": [
     {
@@ -32,12 +32,12 @@
       "isAdult": false,
       "status": "available",
       "search": {
-        "duration": 4139,
-        "usedKeyword": "甄嬛传"
+        "duration": 2092,
+        "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": 1330303.074670571,
-        "segmentType": "MPEG-TS (offset=181)",
+        "avgSpeed": 869198.1132075471,
+        "segmentType": "MPEG-TS (offset=75)",
         "usedProxy": false
       },
       "errorDetail": null
@@ -102,17 +102,17 @@
       "api": "https://ikunzyapi.com/api.php/provide/vod",
       "detail": "https://ikunzy.com",
       "isAdult": false,
-      "status": "available",
+      "status": "m3u8_invalid",
       "search": {
-        "duration": 952,
+        "duration": 804,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": 243344.09296320207,
-        "segmentType": "MPEG-TS",
+        "avgSpeed": null,
+        "segmentType": null,
         "usedProxy": true
       },
-      "errorDetail": null
+      "errorDetail": "m3u8_error: ERR_BAD_RESPONSE"
     },
     {
       "id": "dyttzyapi-com",
@@ -122,11 +122,11 @@
       "isAdult": false,
       "status": "available",
       "search": {
-        "duration": 1169,
+        "duration": 835,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": 111908.69183494293,
+        "avgSpeed": 67548.48966613672,
         "segmentType": "MPEG-TS",
         "usedProxy": true
       },
@@ -158,11 +158,11 @@
       "isAdult": false,
       "status": "available",
       "search": {
-        "duration": 1796,
+        "duration": 1299,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": 105073.51638618245,
+        "avgSpeed": 84193.0447125621,
         "segmentType": "MPEG-TS",
         "usedProxy": true
       },
@@ -176,11 +176,11 @@
       "isAdult": false,
       "status": "available",
       "search": {
-        "duration": 1179,
+        "duration": 246,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": 67665.76819407009,
+        "avgSpeed": 62760,
         "segmentType": "AES-128 encrypted",
         "usedProxy": false
       },
@@ -194,11 +194,11 @@
       "isAdult": false,
       "status": "available",
       "search": {
-        "duration": 261,
+        "duration": 236,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": 515648.5355648536,
+        "avgSpeed": 431663.7478108582,
         "segmentType": "AES-128 encrypted",
         "usedProxy": true
       },
@@ -212,11 +212,11 @@
       "isAdult": false,
       "status": "available",
       "search": {
-        "duration": 411,
+        "duration": 737,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": 184881.51658767773,
+        "avgSpeed": 199539.641943734,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -230,11 +230,11 @@
       "isAdult": false,
       "status": "available",
       "search": {
-        "duration": 1249,
+        "duration": 784,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": 153818.18181818182,
+        "avgSpeed": 293102.3622047244,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -248,11 +248,11 @@
       "isAdult": false,
       "status": "available",
       "search": {
-        "duration": 882,
+        "duration": 725,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": 73462.18487394958,
+        "avgSpeed": 32273.18874019382,
         "segmentType": "MPEG-TS",
         "usedProxy": true
       },
@@ -266,11 +266,11 @@
       "isAdult": false,
       "status": "available",
       "search": {
-        "duration": 341,
+        "duration": 417,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": 240170,
+        "avgSpeed": 1667853.2110091744,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -284,11 +284,11 @@
       "isAdult": false,
       "status": "available",
       "search": {
-        "duration": 306,
+        "duration": 184,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": 454918.6813186813,
+        "avgSpeed": 1034270.893371758,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -302,11 +302,11 @@
       "isAdult": false,
       "status": "available",
       "search": {
-        "duration": 391,
+        "duration": 372,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": 547454.2314335061,
+        "avgSpeed": 761961.5384615385,
         "segmentType": "AES-128 encrypted",
         "usedProxy": true
       },
@@ -338,11 +338,11 @@
       "isAdult": false,
       "status": "available",
       "search": {
-        "duration": 360,
+        "duration": 600,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": 614294.5736434108,
+        "avgSpeed": 831958.0052493438,
         "segmentType": "AES-128 encrypted",
         "usedProxy": true
       },
@@ -356,7 +356,7 @@
       "isAdult": false,
       "status": "m3u8_invalid",
       "search": {
-        "duration": 156,
+        "duration": 256,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
@@ -390,17 +390,17 @@
       "api": "https://api.ukuapi88.com/api.php/provide/vod",
       "detail": "https://www.ukuzy.com",
       "isAdult": false,
-      "status": "m3u8_invalid",
+      "status": "available",
       "search": {
-        "duration": 369,
+        "duration": 162,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": null,
-        "segmentType": null,
+        "avgSpeed": 66752.42290748899,
+        "segmentType": "MPEG-TS",
         "usedProxy": true
       },
-      "errorDetail": "m3u8_error: ERR_BAD_REQUEST"
+      "errorDetail": null
     },
     {
       "id": "api-guangsuapi-com",
@@ -408,17 +408,17 @@
       "api": "https://api.guangsuapi.com/api.php/provide/vod",
       "detail": "https://api.guangsuapi.com",
       "isAdult": false,
-      "status": "m3u8_invalid",
+      "status": "available",
       "search": {
-        "duration": 381,
+        "duration": 281,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": null,
-        "segmentType": null,
+        "avgSpeed": 775002.4449877751,
+        "segmentType": "AES-128 encrypted",
         "usedProxy": true
       },
-      "errorDetail": "m3u8_error: ERR_BAD_RESPONSE"
+      "errorDetail": null
     },
     {
       "id": "www-hongniuzy-com",
@@ -428,11 +428,11 @@
       "isAdult": false,
       "status": "available",
       "search": {
-        "duration": 365,
+        "duration": 257,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": 454120.3438395416,
+        "avgSpeed": 843021.2765957447,
         "segmentType": "AES-128 encrypted",
         "usedProxy": false
       },
@@ -446,11 +446,11 @@
       "isAdult": false,
       "status": "available",
       "search": {
-        "duration": 956,
+        "duration": 319,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": 184444.44444444444,
+        "avgSpeed": 231513.353115727,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -462,27 +462,9 @@
       "api": "https://cj.rycjapi.com/api.php/provide/vod",
       "detail": "https://www.ryzyw.com",
       "isAdult": false,
-      "status": "available",
-      "search": {
-        "duration": 1780,
-        "usedKeyword": "哈哈哈哈"
-      },
-      "play": {
-        "avgSpeed": 94211.87077385424,
-        "segmentType": "MPEG-TS",
-        "usedProxy": true
-      },
-      "errorDetail": null
-    },
-    {
-      "id": "www-haohuazy-com",
-      "name": "豪华资源",
-      "api": "https://hhzyapi.com/api.php/provide/vod",
-      "detail": "https://www.haohuazy.com",
-      "isAdult": false,
       "status": "m3u8_invalid",
       "search": {
-        "duration": 409,
+        "duration": 1685,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
@@ -490,7 +472,25 @@
         "segmentType": null,
         "usedProxy": true
       },
-      "errorDetail": "m3u8_error: ERR_BAD_RESPONSE"
+      "errorDetail": "m3u8_error: ECONNABORTED"
+    },
+    {
+      "id": "www-haohuazy-com",
+      "name": "豪华资源",
+      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "detail": "https://www.haohuazy.com",
+      "isAdult": false,
+      "status": "available",
+      "search": {
+        "duration": 394,
+        "usedKeyword": "哈哈哈哈"
+      },
+      "play": {
+        "avgSpeed": 756505.9665871122,
+        "segmentType": "AES-128 encrypted",
+        "usedProxy": true
+      },
+      "errorDetail": null
     },
     {
       "id": "bdzy1-com",
@@ -536,11 +536,11 @@
       "isAdult": false,
       "status": "available",
       "search": {
-        "duration": 1290,
+        "duration": 1105,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": 107550.3173164098,
+        "avgSpeed": 159876.01078167115,
         "segmentType": "MPEG-TS",
         "usedProxy": true
       },
@@ -554,11 +554,11 @@
       "isAdult": false,
       "status": "available",
       "search": {
-        "duration": 354,
+        "duration": 438,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": 256866.31016042782,
+        "avgSpeed": 1642734.939759036,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -572,11 +572,11 @@
       "isAdult": false,
       "status": "available",
       "search": {
-        "duration": 248,
+        "duration": 389,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": 487030.58823529416,
+        "avgSpeed": 969978.3783783783,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -608,11 +608,11 @@
       "isAdult": false,
       "status": "available",
       "search": {
-        "duration": 1376,
+        "duration": 892,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": 123401.63191296464,
+        "avgSpeed": 116434.55945252352,
         "segmentType": "MPEG-TS",
         "usedProxy": true
       },
@@ -626,11 +626,11 @@
       "isAdult": false,
       "status": "available",
       "search": {
-        "duration": 335,
+        "duration": 355,
         "usedKeyword": "哈哈哈哈"
       },
       "play": {
-        "avgSpeed": 472393.44262295077,
+        "avgSpeed": 622742.6326129666,
         "segmentType": "AES-128 encrypted",
         "usedProxy": true
       },
@@ -734,11 +734,11 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 265,
+        "duration": 177,
         "usedKeyword": "家庭教师"
       },
       "play": {
-        "avgSpeed": 370969.89966555184,
+        "avgSpeed": 372036.4159080019,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -752,11 +752,11 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 309,
+        "duration": 314,
         "usedKeyword": "三上悠亚"
       },
       "play": {
-        "avgSpeed": 1294881.0572687224,
+        "avgSpeed": 919993.7402190923,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -770,11 +770,11 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 3807,
+        "duration": 165,
         "usedKeyword": "三上悠亚"
       },
       "play": {
-        "avgSpeed": 1112007.561436673,
+        "avgSpeed": 1438268.9486552568,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -788,11 +788,11 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 511,
+        "duration": 500,
         "usedKeyword": "三上悠亚"
       },
       "play": {
-        "avgSpeed": 1309300.6681514475,
+        "avgSpeed": 1084642.066420664,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -806,11 +806,11 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 3606,
+        "duration": 235,
         "usedKeyword": "三上悠亚"
       },
       "play": {
-        "avgSpeed": 1028412.5874125875,
+        "avgSpeed": 1407301.4354066986,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -824,13 +824,13 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 341,
-        "usedKeyword": "三上悠亚"
+        "duration": 2712,
+        "usedKeyword": "家庭教师"
       },
       "play": {
-        "avgSpeed": 12832.263242375602,
+        "avgSpeed": 243378.72991583782,
         "segmentType": "MPEG-TS",
-        "usedProxy": true
+        "usedProxy": false
       },
       "errorDetail": null
     },
@@ -842,11 +842,11 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 104,
+        "duration": 148,
         "usedKeyword": "三上悠亚"
       },
       "play": {
-        "avgSpeed": 942430.7036247335,
+        "avgSpeed": 944444.4444444444,
         "segmentType": "AES-128 encrypted",
         "usedProxy": false
       },
@@ -860,11 +860,11 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 1138,
+        "duration": 1084,
         "usedKeyword": "三上悠亚"
       },
       "play": {
-        "avgSpeed": 1434615.114235501,
+        "avgSpeed": 1838504.5045045044,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -878,11 +878,11 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 159,
+        "duration": 152,
         "usedKeyword": "三上悠亚"
       },
       "play": {
-        "avgSpeed": 1171636.3636363635,
+        "avgSpeed": 1961952.7559055118,
         "segmentType": "AES-128 encrypted",
         "usedProxy": false
       },
@@ -896,11 +896,11 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 1028,
+        "duration": 991,
         "usedKeyword": "三上悠亚"
       },
       "play": {
-        "avgSpeed": 1421707.3760580411,
+        "avgSpeed": 1113401.5151515151,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -932,11 +932,11 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 236,
+        "duration": 281,
         "usedKeyword": "三上悠亚"
       },
       "play": {
-        "avgSpeed": 1330036.1990950226,
+        "avgSpeed": 1070812.3861566484,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -950,11 +950,11 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 896,
+        "duration": 797,
         "usedKeyword": "三上悠亚"
       },
       "play": {
-        "avgSpeed": 1340652.2234891676,
+        "avgSpeed": 1071788.514129444,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -968,11 +968,11 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 979,
+        "duration": 850,
         "usedKeyword": "三上悠亚"
       },
       "play": {
-        "avgSpeed": 1381612.2209165688,
+        "avgSpeed": 1036818.3421516756,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -986,7 +986,7 @@
       "isAdult": true,
       "status": "m3u8_invalid",
       "search": {
-        "duration": 779,
+        "duration": 530,
         "usedKeyword": "三上悠亚"
       },
       "play": {
@@ -1004,7 +1004,7 @@
       "isAdult": true,
       "status": "m3u8_invalid",
       "search": {
-        "duration": 493,
+        "duration": 522,
         "usedKeyword": "三上悠亚"
       },
       "play": {
@@ -1022,11 +1022,11 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 1926,
+        "duration": 1592,
         "usedKeyword": "三上悠亚"
       },
       "play": {
-        "avgSpeed": 1852212.9120879122,
+        "avgSpeed": 2791741.2008281574,
         "segmentType": "MPEG-TS (offset=75)",
         "usedProxy": false
       },
@@ -1040,11 +1040,11 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 1240,
+        "duration": 1388,
         "usedKeyword": "三上悠亚"
       },
       "play": {
-        "avgSpeed": 1411745.3580901856,
+        "avgSpeed": 1400649.2146596857,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -1058,11 +1058,11 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 1126,
+        "duration": 1234,
         "usedKeyword": "三上悠亚"
       },
       "play": {
-        "avgSpeed": 1312734.4913151364,
+        "avgSpeed": 2011742.424242424,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -1076,11 +1076,11 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 168,
+        "duration": 259,
         "usedKeyword": "家庭教师"
       },
       "play": {
-        "avgSpeed": 780978.8053949904,
+        "avgSpeed": 663367.0473083197,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -1148,11 +1148,11 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 628,
+        "duration": 732,
         "usedKeyword": "家庭教师"
       },
       "play": {
-        "avgSpeed": 1924088.4955752213,
+        "avgSpeed": 1188098.3606557378,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -1166,11 +1166,11 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 903,
+        "duration": 787,
         "usedKeyword": "三上悠亚"
       },
       "play": {
-        "avgSpeed": 1405377.049180328,
+        "avgSpeed": 1187368.4210526317,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -1184,11 +1184,11 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 737,
+        "duration": 1108,
         "usedKeyword": "三上悠亚"
       },
       "play": {
-        "avgSpeed": 818854.415274463,
+        "avgSpeed": 1042857.1428571428,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
@@ -1202,11 +1202,11 @@
       "isAdult": true,
       "status": "available",
       "search": {
-        "duration": 543,
+        "duration": 570,
         "usedKeyword": "三上悠亚"
       },
       "play": {
-        "avgSpeed": 1373542.0560747664,
+        "avgSpeed": 1098833.644859813,
         "segmentType": "MPEG-TS",
         "usedProxy": false
       },
